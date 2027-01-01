@@ -7,4 +7,4 @@ Copie statique du site geraldlamoureux.ca, auparavant hébergé sur Wix. Aucun l
 - `polices/` : caractères Syne et Instrument Sans (licence libre OFL), hébergés avec le site
 - Les adresses des pages sont les mêmes que sur l'ancien site.
 
-© Gérald Lamoureux. Toute reproduction du contenu et des œuvres est interdite sans accord écrit.
+© Gérald Lamoureux. Toute reproduction du contenu et des œuvres est interdite sans l’accord écrit de la famille.

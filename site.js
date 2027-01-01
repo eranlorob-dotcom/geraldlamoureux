@@ -7,9 +7,11 @@
   document.addEventListener('click',function(e){if(!e.target.closest('.entete'))fermer()});
   document.addEventListener('keydown',function(e){if(e.key==='Escape')fermer()});
   var v=document.querySelector('video');if(v&&matchMedia('(prefers-reduced-motion:reduce)').matches){v.removeAttribute('autoplay');v.pause()}
+  var bp=document.querySelector('.pause');
+  if(v&&bp){var etat=function(){bp.textContent=v.paused?'Lecture':'Pause'};v.onplay=v.onpause=etat;etat();bp.onclick=function(){if(v.paused)v.play();else v.pause()}}
   var l=[].slice.call(document.querySelectorAll('.galerie a'));if(!l.length||!window.HTMLDialogElement)return;
   var d=document.createElement('dialog'),i=0;
-  d.innerHTML='<button class="fermer" aria-label="Fermer">×</button><button class="prec" aria-label="Précédent">‹</button><button class="suiv" aria-label="Suivant">›</button><figure><img alt=""><figcaption><strong></strong><br><span></span></figcaption></figure>';
+  d.innerHTML='<button class="fermer" aria-label="Fermer">×</button><button class="prec" aria-label="Précédent">‹</button><button class="suiv" aria-label="Suivant">›</button><figure><img alt=""><figcaption><strong></strong><br><span style="white-space:pre-line"></span></figcaption></figure>';
   document.body.appendChild(d);
   function voir(n){i=(n+l.length)%l.length;var a=l[i],m=d.querySelector('img');m.src=a.href;m.alt=a.querySelector('img').alt;d.querySelector('strong').textContent=a.dataset.titre;d.querySelector('span').textContent=a.dataset.detail}
   l.forEach(function(a,n){a.onclick=function(e){if(e.ctrlKey||e.metaKey)return;e.preventDefault();voir(n);d.showModal()}});

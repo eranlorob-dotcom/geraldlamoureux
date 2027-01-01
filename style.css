@@ -48,13 +48,11 @@ h1{font-size:clamp(2.1rem,4.6vw,3.5rem);letter-spacing:-.02em}h2{font-size:clamp
 .demarche h2{grid-column:1/-1;font-size:clamp(2.1rem,4.6vw,3.5rem)}
 .texte{grid-column:1/8;max-width:66ch}.texte p:last-child{margin:0}.texte+figure{grid-column:9/13}.texte+figure img{width:100%;max-width:400px}
 .atelier{grid-column:1/6}.atelier img{width:100%}.bas{grid-column:6/13;justify-self:end}
-.expo{background:var(--encre);color:var(--creme);display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.expo{background:var(--prune);color:var(--creme);display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
 .film{position:relative;min-height:420px}.film video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .pause{position:absolute;left:16px;bottom:16px;font:inherit;font-size:.95rem;min-height:44px;padding:0 18px;border:0;background:var(--encre);color:var(--creme);cursor:pointer}
 .affiche{padding:clamp(32px,5vw,72px) var(--marge) clamp(32px,5vw,72px) clamp(24px,4vw,56px)}.affiche img{width:100%;margin-bottom:28px}.affiche h2{margin-bottom:.6em}.affiche p:last-child{margin:1.6em 0 0}
 .affiche .bouton{background:var(--creme);color:var(--encre)}.affiche .bouton:hover{background:#fff}
-.contact{background:var(--rose);padding:clamp(48px,6vw,88px) var(--marge);display:flex;flex-wrap:wrap;align-items:baseline;gap:16px 56px;font-size:1.25rem}.contact h2{font-size:clamp(2.1rem,4.6vw,3.5rem);margin-right:auto}.contact p{margin:0}
-.contact p:first-of-type a{font:700 1.6rem var(--titre);white-space:nowrap}
 
 /* Galeries */
 .salle{background:var(--mur);color:#fff;padding:clamp(40px,6vw,88px) var(--marge) clamp(28px,3.4vw,48px)}.salle p{margin:0 0 .5em}.salle h1+p{margin-top:1.2em}.salle .intro{margin-bottom:0}
@@ -92,7 +90,7 @@ main>h1,main>h2{padding:clamp(32px,4.5vw,64px) var(--marge) 32px}
 .liens img{width:auto;height:150px;object-fit:contain;object-position:0 100%}
 
 /* Pied de page */
-.pied{background:var(--encre);color:var(--creme);font-size:.95rem}.pied div{padding:40px var(--marge);display:flex;gap:20px 48px;justify-content:space-between;flex-wrap:wrap}.pied p{margin:0;max-width:75ch}.reseaux a{margin-right:20px;display:inline-block;padding:4px 0}
+.pied{background:var(--encre);color:var(--creme);font-size:.95rem}.pied div{padding:40px var(--marge);display:flex;gap:20px 48px;justify-content:space-between;flex-wrap:wrap}.pied p{margin:0;max-width:75ch}.courriel a{display:inline-block;padding:4px 0}
 
 /* Agrandissement des tableaux */
 dialog{border:0;padding:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:#fff;color:var(--encre)}
